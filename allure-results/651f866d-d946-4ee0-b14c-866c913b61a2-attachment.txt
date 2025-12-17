@@ -1,0 +1,3 @@
+[ 'ZARA COAT 3', 'ADIDAS ORIGINAL', 'iphone 13 pro' ]
+Products in cart: [ 'Automation', 'ZARA COAT 3', 'ADIDAS ORIGINAL' ]
+ | 693be90132ed8658712ed2c9 | 

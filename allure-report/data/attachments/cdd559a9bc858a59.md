@@ -1,0 +1,114 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e5]:
+    - generic [ref=e7]:
+      - link "Automation Automation Practice":
+        - /url: ""
+        - generic [ref=e8] [cursor=pointer]:
+          - heading "Automation" [level=3] [ref=e9]
+          - paragraph [ref=e10]: Automation Practice
+    - text: 
+    - list [ref=e11]:
+      - listitem [ref=e12] [cursor=pointer]:
+        - button " HOME" [ref=e13]:
+          - generic [ref=e14]: 
+          - text: HOME
+      - listitem
+      - listitem [ref=e15] [cursor=pointer]:
+        - button " ORDERS" [ref=e16]:
+          - generic [ref=e17]: 
+          - text: ORDERS
+      - listitem [ref=e18] [cursor=pointer]:
+        - button " Cart" [ref=e19]:
+          - generic [ref=e20]: 
+          - text: Cart
+      - listitem [ref=e21] [cursor=pointer]:
+        - button "Sign Out" [ref=e22]:
+          - generic [ref=e23]: 
+          - text: Sign Out
+  - generic [ref=e24]:
+    - heading "Your Orders" [level=1] [ref=e25]
+    - table [ref=e26]:
+      - rowgroup [ref=e27]:
+        - row "Order Id Product Image Name Price Ordered Date View Delete" [ref=e28]:
+          - columnheader "Order Id" [ref=e29]
+          - columnheader "Product Image" [ref=e30]
+          - columnheader "Name" [ref=e31]
+          - columnheader "Price" [ref=e32]
+          - columnheader "Ordered Date" [ref=e33]
+          - columnheader "View" [ref=e34]
+          - columnheader "Delete" [ref=e35]
+      - rowgroup [ref=e36]:
+        - row "693bdf1232ed8658712eb81b ZARA COAT 3 $ 11500 Fri Dec 12 View Delete" [ref=e37]:
+          - rowheader "693bdf1232ed8658712eb81b" [ref=e38]
+          - cell [ref=e39]:
+            - img [ref=e40]
+          - cell "ZARA COAT 3" [ref=e41]
+          - cell "$ 11500" [ref=e42]
+          - cell "Fri Dec 12" [ref=e43]
+          - cell "View" [ref=e44]:
+            - button "View" [ref=e45] [cursor=pointer]
+          - cell "Delete" [ref=e46]:
+            - button "Delete" [ref=e47] [cursor=pointer]
+        - row "693bdf0a32ed8658712eb7ce ADIDAS ORIGINAL $ 11500 Fri Dec 12 View Delete" [ref=e48]:
+          - rowheader "693bdf0a32ed8658712eb7ce" [ref=e49]
+          - cell [ref=e50]:
+            - img [ref=e51]
+          - cell "ADIDAS ORIGINAL" [ref=e52]
+          - cell "$ 11500" [ref=e53]
+          - cell "Fri Dec 12" [ref=e54]
+          - cell "View" [ref=e55]:
+            - button "View" [ref=e56] [cursor=pointer]
+          - cell "Delete" [ref=e57]:
+            - button "Delete" [ref=e58] [cursor=pointer]
+        - row "693bc25932ed8658712e7c76 ZARA COAT 3 $ 11500 Fri Dec 12 View Delete" [ref=e59]:
+          - rowheader "693bc25932ed8658712e7c76" [ref=e60]
+          - cell [ref=e61]:
+            - img [ref=e62]
+          - cell "ZARA COAT 3" [ref=e63]
+          - cell "$ 11500" [ref=e64]
+          - cell "Fri Dec 12" [ref=e65]
+          - cell "View" [ref=e66]:
+            - button "View" [ref=e67] [cursor=pointer]
+          - cell "Delete" [ref=e68]:
+            - button "Delete" [ref=e69] [cursor=pointer]
+        - row "693bc24f32ed8658712e7c28 ZARA COAT 3 $ 11500 Fri Dec 12 View Delete" [ref=e70]:
+          - rowheader "693bc24f32ed8658712e7c28" [ref=e71]
+          - cell [ref=e72]:
+            - img [ref=e73]
+          - cell "ZARA COAT 3" [ref=e74]
+          - cell "$ 11500" [ref=e75]
+          - cell "Fri Dec 12" [ref=e76]
+          - cell "View" [ref=e77]:
+            - button "View" [ref=e78] [cursor=pointer]
+          - cell "Delete" [ref=e79]:
+            - button "Delete" [ref=e80] [cursor=pointer]
+        - row "693bc24f32ed8658712e7c25 ADIDAS ORIGINAL $ 11500 Fri Dec 12 View Delete" [ref=e81]:
+          - rowheader "693bc24f32ed8658712e7c25" [ref=e82]
+          - cell [ref=e83]:
+            - img [ref=e84]
+          - cell "ADIDAS ORIGINAL" [ref=e85]
+          - cell "$ 11500" [ref=e86]
+          - cell "Fri Dec 12" [ref=e87]
+          - cell "View" [ref=e88]:
+            - button "View" [ref=e89] [cursor=pointer]
+          - cell "Delete" [ref=e90]:
+            - button "Delete" [ref=e91] [cursor=pointer]
+        - row "693bc24f32ed8658712e7c15 ZARA COAT 3 $ 11500 Fri Dec 12 View Delete" [ref=e92]:
+          - rowheader "693bc24f32ed8658712e7c15" [ref=e93]
+          - cell [ref=e94]:
+            - img [ref=e95]
+          - cell "ZARA COAT 3" [ref=e96]
+          - cell "$ 11500" [ref=e97]
+          - cell "Fri Dec 12" [ref=e98]
+          - cell "View" [ref=e99]:
+            - button "View" [ref=e100] [cursor=pointer]
+          - cell "Delete" [ref=e101]:
+            - button "Delete" [ref=e102] [cursor=pointer]
+    - generic [ref=e103]: "* If orders Will be more than 7 your last order will get deleted"
+  - generic [ref=e105]:
+    - button "Go Back to Shop" [ref=e106] [cursor=pointer]
+    - button "Go Back to Cart" [ref=e107] [cursor=pointer]
+```

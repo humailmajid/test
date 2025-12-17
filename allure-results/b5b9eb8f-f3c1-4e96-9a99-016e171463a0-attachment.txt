@@ -1,0 +1,6 @@
+Available products: [ 'ZARA COAT 3', 'ADIDAS ORIGINAL', 'iphone 13 pro' ]
+Looking for product: ZARA COAT 3
+Comparing: "ZARA COAT 3" === "ZARA COAT 3"
+Product found! Adding to cart...
+Product added to cart!
+ | 693be90832ed8658712ed326 | 
